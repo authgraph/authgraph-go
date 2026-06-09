@@ -16,7 +16,7 @@ type SchemaValidationResult struct {
 // ValidateSchema validates a permission schema without applying it.
 func (c *Client) ValidateSchema(ctx context.Context, schema string) (*SchemaValidationResult, error) {
 	body := map[string]interface{}{
-		"schema": schema,
+		"schema":  schema,
 		"dry_run": true,
 	}
 
